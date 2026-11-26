@@ -1,0 +1,6 @@
+{
+  "name": "همراه ازدواج پایدار",
+  "description": "سامانه جامع و امن مدیریت مسیر پیش از ازدواج تا پیگیری پنج‌ساله خانواده با ارزیابی هفت‌گانه، آموزش زوج‌ها و خانواده‌ها، نقشه زندگی مشترک و مدیریت بحران.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-feature-settings: "ss01" 1;
+  }
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", "Vazirmatn", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums-fa {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
